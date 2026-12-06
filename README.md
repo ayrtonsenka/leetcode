@@ -59,10 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ayrtonsenka/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/ayrtonsenka/leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/ayrtonsenka/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/ayrtonsenka/leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/ayrtonsenka/leetcode/tree/master/0168-excel-sheet-column-title) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ayrtonsenka/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayrtonsenka/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Trie
 |  |
@@ -107,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayrtonsenka/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ayrtonsenka/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
