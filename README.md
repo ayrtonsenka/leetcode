@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayrtonsenka/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ayrtonsenka/leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/ayrtonsenka/leetcode/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/ayrtonsenka/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ayrtonsenka/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/ayrtonsenka/leetcode/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/ayrtonsenka/leetcode/tree/master/0202-happy-number) |
 ## Math
 |  |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ayrtonsenka/leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 ## Stack
 |  |
 | ------- |
@@ -176,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -188,4 +192,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ayrtonsenka/leetcode/tree/master/0136-single-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
