@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/ayrtonsenka/leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
 ## Array
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ayrtonsenka/leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/ayrtonsenka/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/ayrtonsenka/leetcode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ayrtonsenka/leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
 ## Counting
 |  |
 | ------- |
