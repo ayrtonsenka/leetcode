@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ayrtonsenka/leetcode/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/ayrtonsenka/leetcode/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/ayrtonsenka/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/ayrtonsenka/leetcode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 | [2239-find-closest-number-to-zero](https://github.com/ayrtonsenka/leetcode/tree/master/2239-find-closest-number-to-zero) |
 ## Two Pointers
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ayrtonsenka/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/ayrtonsenka/leetcode/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/ayrtonsenka/leetcode/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/ayrtonsenka/leetcode/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
