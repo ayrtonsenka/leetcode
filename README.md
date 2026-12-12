@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/ayrtonsenka/leetcode/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/ayrtonsenka/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ayrtonsenka/leetcode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 | [2239-find-closest-number-to-zero](https://github.com/ayrtonsenka/leetcode/tree/master/2239-find-closest-number-to-zero) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/ayrtonsenka/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ayrtonsenka/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
 ## Math
 |  |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/ayrtonsenka/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/ayrtonsenka/leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/ayrtonsenka/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ayrtonsenka/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/ayrtonsenka/leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 ## Interactive
@@ -146,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ayrtonsenka/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ayrtonsenka/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 ## Stack
 |  |
 | ------- |
@@ -216,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/ayrtonsenka/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
