@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/ayrtonsenka/leetcode/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/ayrtonsenka/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 ## Math
 |  |
 | ------- |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
