@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/ayrtonsenka/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ayrtonsenka/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/ayrtonsenka/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/ayrtonsenka/leetcode/tree/master/0463-island-perimeter) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ayrtonsenka/leetcode/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/ayrtonsenka/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/ayrtonsenka/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 ## String
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Math
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/ayrtonsenka/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/ayrtonsenka/leetcode/tree/master/0278-first-bad-version) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 ## Interactive
 |  |
@@ -158,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/ayrtonsenka/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ayrtonsenka/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/ayrtonsenka/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
 ## Stack
