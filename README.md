@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/ayrtonsenka/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/ayrtonsenka/leetcode/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/ayrtonsenka/leetcode/tree/master/0367-valid-perfect-square) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/ayrtonsenka/leetcode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/ayrtonsenka/leetcode/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 ## Interactive
 |  |
