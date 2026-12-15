@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/ayrtonsenka/leetcode/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/ayrtonsenka/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 | [2239-find-closest-number-to-zero](https://github.com/ayrtonsenka/leetcode/tree/master/2239-find-closest-number-to-zero) |
 ## Two Pointers
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ayrtonsenka/leetcode/tree/master/0258-add-digits) |
+| [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
 ## Number Theory
 |  |
 | ------- |
