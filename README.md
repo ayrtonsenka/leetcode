@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/ayrtonsenka/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
+| [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
 |  |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/ayrtonsenka/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/ayrtonsenka/leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/ayrtonsenka/leetcode/tree/master/0441-arranging-coins) |
+| [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 ## Dynamic Programming
 |  |
 | ------- |
