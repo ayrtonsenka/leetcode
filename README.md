@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 | [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/ayrtonsenka/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0551-student-attendance-record-i](https://github.com/ayrtonsenka/leetcode/tree/master/0551-student-attendance-record-i) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
 |  |
