@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/ayrtonsenka/leetcode/tree/master/0496-next-greater-element-i) |
 | [0598-range-addition-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0598-range-addition-ii) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 | [0812-largest-triangle-area](https://github.com/ayrtonsenka/leetcode/tree/master/0812-largest-triangle-area) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/ayrtonsenka/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/ayrtonsenka/leetcode/tree/master/0551-student-attendance-record-i) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1768-merge-strings-alternately](https://github.com/ayrtonsenka/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/ayrtonsenka/leetcode/tree/master/0496-next-greater-element-i) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
