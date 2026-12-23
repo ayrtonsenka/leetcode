@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/ayrtonsenka/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/ayrtonsenka/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/ayrtonsenka/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/ayrtonsenka/leetcode/tree/master/0463-island-perimeter) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
 |  |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ayrtonsenka/leetcode/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/ayrtonsenka/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/ayrtonsenka/leetcode/tree/master/0463-island-perimeter) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
