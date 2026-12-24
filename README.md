@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/ayrtonsenka/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/ayrtonsenka/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/ayrtonsenka/leetcode/tree/master/0551-student-attendance-record-i) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ayrtonsenka/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/ayrtonsenka/leetcode/tree/master/0496-next-greater-element-i) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ayrtonsenka/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/ayrtonsenka/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -321,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ayrtonsenka/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ayrtonsenka/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/ayrtonsenka/leetcode/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/ayrtonsenka/leetcode/tree/master/0461-hamming-distance) |
 ## Counting
 |  |
