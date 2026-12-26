@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/ayrtonsenka/leetcode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/ayrtonsenka/leetcode/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
+| [1103-distribute-candies-to-people](https://github.com/ayrtonsenka/leetcode/tree/master/1103-distribute-candies-to-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/ayrtonsenka/leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/ayrtonsenka/leetcode/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
+| [1103-distribute-candies-to-people](https://github.com/ayrtonsenka/leetcode/tree/master/1103-distribute-candies-to-people) |
 ## Number Theory
 |  |
 | ------- |
