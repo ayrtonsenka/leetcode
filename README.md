@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/ayrtonsenka/leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/ayrtonsenka/leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
+| [0415-add-strings](https://github.com/ayrtonsenka/leetcode/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/ayrtonsenka/leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0541-reverse-string-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0541-reverse-string-ii) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/ayrtonsenka/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ayrtonsenka/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/ayrtonsenka/leetcode/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/ayrtonsenka/leetcode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/ayrtonsenka/leetcode/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/ayrtonsenka/leetcode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/ayrtonsenka/leetcode/tree/master/0507-perfect-number) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ayrtonsenka/leetcode/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/ayrtonsenka/leetcode/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
 ## Number Theory
 |  |
