@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/ayrtonsenka/leetcode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/ayrtonsenka/leetcode/tree/master/0836-rectangle-overlap) |
+| [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/ayrtonsenka/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayrtonsenka/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
 ## Trie
 |  |
 | ------- |
@@ -397,4 +399,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/ayrtonsenka/leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
