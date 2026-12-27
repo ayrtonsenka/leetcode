@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0598-range-addition-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
 | [0812-largest-triangle-area](https://github.com/ayrtonsenka/leetcode/tree/master/0812-largest-triangle-area) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/ayrtonsenka/leetcode/tree/master/0496-next-greater-element-i) |
 | [0594-longest-harmonious-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/ayrtonsenka/leetcode/tree/master/0506-relative-ranks) |
 | [0594-longest-harmonious-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/ayrtonsenka/leetcode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/ayrtonsenka/leetcode/tree/master/0461-hamming-distance) |
+| [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
