@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/ayrtonsenka/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/ayrtonsenka/leetcode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/ayrtonsenka/leetcode/tree/master/0496-next-greater-element-i) |
+| [0506-relative-ranks](https://github.com/ayrtonsenka/leetcode/tree/master/0506-relative-ranks) |
 | [0598-range-addition-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0598-range-addition-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/ayrtonsenka/leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/ayrtonsenka/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/ayrtonsenka/leetcode/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
@@ -416,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/ayrtonsenka/leetcode/tree/master/1025-divisor-game) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/ayrtonsenka/leetcode/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
