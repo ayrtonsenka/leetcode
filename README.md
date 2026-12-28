@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/ayrtonsenka/leetcode/tree/master/0704-binary-search) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/ayrtonsenka/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0812-largest-triangle-area](https://github.com/ayrtonsenka/leetcode/tree/master/0812-largest-triangle-area) |
 | [2239-find-closest-number-to-zero](https://github.com/ayrtonsenka/leetcode/tree/master/2239-find-closest-number-to-zero) |
 ## Two Pointers
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/ayrtonsenka/leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
