@@ -1,6 +1,8 @@
 class Solution:
     def sortArrayByParity(self, nums: list[int]) -> list[int]:
-        parni = [i for i in nums if i % 2 == 0]
-        neparni = [i for i in nums if i % 2 != 0]
-
-        return parni + neparni
+        l = 0
+        for r in range(len(nums)):
+            if nums[r] % 2 == 0:
+                nums[l], nums[r] = nums[r], nums[l]
+                l += 1
+        return nums
