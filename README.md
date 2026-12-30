@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0598-range-addition-ii](https://github.com/ayrtonsenka/leetcode/tree/master/0598-range-addition-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/ayrtonsenka/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0605-can-place-flowers](https://github.com/ayrtonsenka/leetcode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayrtonsenka/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ayrtonsenka/leetcode/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ayrtonsenka/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/ayrtonsenka/leetcode/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/ayrtonsenka/leetcode/tree/master/0605-can-place-flowers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayrtonsenka/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
